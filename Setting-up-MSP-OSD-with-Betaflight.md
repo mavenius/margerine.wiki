@@ -1,10 +1,10 @@
-### Prerequisites:
+### Prerequisites
 1. Install DJI Assistant V2 for FPV
     - This will install the drivers so Windows knows how to interact with the devices when they are plugged in via USB. After running the installer, you don't need to actually run DJI Assistant unless you need to upgrade your firmware to the supported version.
 2. Install node.js
     - https://nodejs.org/
 
-### Steps:
+### Steps
 1. Plug in goggles to USB, power on
 2. Navigate to https://testing.fpv.wtf
     - Click Root, follow prompts.
