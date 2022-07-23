@@ -10,6 +10,7 @@
     - Click Root, follow prompts.
 3. Run Margerine exploit:
     - https://github.com/fpv-wtf/margerine#tldr
+        - *This step should not be necessary*
      
 4. Navigate to https://testing.fpv.wtf
     - Run install wftos, follow prompts.
